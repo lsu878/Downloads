@@ -5,6 +5,17 @@
 | 앱 | 다운로드 | 지원 환경 |
 | --- | --- | --- |
 | Orbit Explorer | [Explorer 릴리스](https://github.com/lsu878/Downloads/releases?q=explorer-v) | Windows 10 2004 이상 · Windows 11 x64 |
+| Orbit Devices | [Windows x64 ZIP](https://github.com/lsu878/Downloads/releases/download/devices-v1.2.0/OrbitDevices-win-x64.zip) · [Devices 릴리스](https://github.com/lsu878/Downloads/releases?q=devices-v) | Windows 11 x64 |
+
+## Orbit Devices 설치
+
+Orbit Devices는 주변기기의 배터리 잔량과 충전 기록을 확인하고 알림과 위젯을 설정하는 앱입니다.
+
+1. 같은 버전의 **OrbitDevices-win-x64.zip**과 [SHA256SUMS.txt](https://github.com/lsu878/Downloads/releases/download/devices-v1.2.0/SHA256SUMS.txt)를 받습니다. Windows용 미서명 포터블 앱입니다.
+2. PowerShell에서 `Get-FileHash .\OrbitDevices-win-x64.zip`을 실행하고 SHA-256이 일치하는지 확인합니다.
+3. 기존 Orbit을 트레이에서 종료합니다. 쓰기 가능한 폴더에 ZIP 전체를 풀고 **OrbitDevices.exe**를 실행합니다. 같은 Windows 계정의 설정, 장치 별칭과 배터리 기록을 유지합니다.
+
+1.1.0 이하에서 GitHub 연결 없이 전환할 때는 이 ZIP을 한 번 직접 설치하세요. 1.2.0부터 **설정 → 업데이트 → 업데이트 확인**에서 로그인 없이 새 버전을 확인하고 설치할 수 있습니다.
 
 ## Orbit Explorer 설치
 
