@@ -5,7 +5,7 @@
 | 앱 | 다운로드 | 지원 환경 |
 | --- | --- | --- |
 | Orbit Explorer | [0.18.0 시험판 ZIP](https://github.com/lsu878/Downloads/releases/download/explorer-v0.18.0/OrbitExplorer-win-x64.zip) · [Explorer 릴리스](https://github.com/lsu878/Downloads/releases?q=explorer-v) | Windows 10 2004 이상 · Windows 11 x64 |
-| Orbit Devices | [1.2.0 ZIP](https://github.com/lsu878/Downloads/releases/download/devices-v1.2.0/OrbitDevices-win-x64.zip) · [Devices 릴리스](https://github.com/lsu878/Downloads/releases?q=devices-v) | Windows 11 x64 |
+| Orbit Devices | [2.0.1 ZIP](https://github.com/lsu878/Downloads/releases/download/devices-v2.0.1/OrbitDevices-win-x64.zip) · [Devices 릴리스](https://github.com/lsu878/Downloads/releases?q=devices-v) | Windows 11 x64 |
 
 ## Orbit Devices 설치
 
